@@ -1,6 +1,9 @@
 Name : Kranthi Kumar Gangineni
 
 
+Mail Id: kgh68@mail.umkc.edu
+
+
 Professor : Praveen Rao
 
 
